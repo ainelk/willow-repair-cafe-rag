@@ -1,0 +1,15 @@
+{"question":"Can I keep something I borrowed for an extra week?","expected":["loan-return"]}
+{"question":"What happens if I get there fifteen minutes after my slot starts?","expected":["visit-late"]}
+{"question":"Does the building have an entrance without stairs?","expected":["access-visit"]}
+{"question":"Can I take your drill home to work on my shelf?","expected":["loan-eligibility"]}
+{"question":"Would someone help me with a torn seam on a clean shirt?","expected":["textile-intake"]}
+{"question":"What should I do if a tool I checked out is broken?","expected":["loan-damage"]}
+{"question":"Do I need to be a repair expert to help at the welcome desk?","expected":["volunteer-start"]}
+{"question":"Can I come in with no reservation?","expected":["visit-booking"]}
+{"question":"May a carer accompany me to my visit?","expected":["access-visit"]}
+{"question":"Do you take leather upholstery?","expected":["textile-intake"]}
+{"question":"What does a membership cost?","expected":["loan-eligibility"]}
+{"question":"Do you offer weekend sourdough baking classes?","expected":[]}
+{"question":"How many parking spaces are in the rear car park?","expected":[]}
+{"question":"Can you sharpen my ice skates?","expected":[]}
+{"question":"Is there somewhere to buy lunch?","expected":[]}
