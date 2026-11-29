@@ -1,27 +1,27 @@
 # Demonstration transcript
 
-The video uses synthesized narration and shows output from the local CLI. The text below can also serve as a script for a presenter.
+The video shows output recorded from the local CLI. The script follows the same sequence as the demonstration.
 
 ## 1. The idea
 
-Willow Repair Café is a fictional community workshop. Its visitors need quick answers about appointments, the tool library, and what they can bring. This assistant uses the café's handbook to answer questions and shows the passages behind each answer. The README documents the setup, design, and limits.
+This is Willow Repair Café, a handbook assistant for a fictional community workshop. Visitors can ask about appointments, the tool library, and what they can bring. The assistant shows which handbook passages support its answers, so visitors can check the details for themselves.
 
 ## 2. The source data
 
-The handbook has twelve original source entries. Each entry is a standalone chunk, with a stable ID, title, topic, audience, and edition. Here is the rule for tool renewals. A member can ask for one more week if nobody is waiting and they request it before the due date.
+The project README explains how to run the system and what it can answer. The dataset contains twelve original handbook sections. Each section has a title, a stable source ID, a topic, an audience, and an edition. One section, for example, explains when a visitor can renew a tool loan.
 
 ## 3. Indexing and vector search
 
-The index command embeds each handbook title and passage using the B G E small English model. Each embedding has three hundred and eighty-four dimensions. SQLite stores the original text and the vectors. The inspect command confirms twelve vectors and cosine search.
+The index command converts each handbook section into a three hundred and eighty-four dimensional embedding. SQLite stores the text and the vectors. The inspect command confirms that the database contains twelve vectors and that search uses cosine similarity to find the closest passages.
 
 ## 4. Passing context to the language model
 
-The command line embeds the question using the same model. SQLite ranks the three closest passages. The application keeps passages above the similarity cutoff, then places them in the chat request alongside the original question. A local Qwen model served by llama dot C P P generates the answer.
+When a visitor asks a question, the application embeds it with the same model and retrieves the closest passages. The original question and relevant excerpts are sent to a local Qwen language model. The model uses that context to choose the evidence for the answer.
 
 ## 5. Asking the assistant
 
-Here is a visitor asking whether they can renew a tool loan for another week and when to request it. The trace shows that the tool renewal section ranks first. The answer cites that section, and the command line prints the original excerpt so the visitor can verify the renewal details.
+Here I ask whether I can renew a tool loan for another week and when I need to ask. The renewal policy ranks first. It gives the allowed extension and says to request it before the due date. The assistant displays the source so I can check the exact wording.
 
 ## 6. Unsupported questions and evaluation
 
-The next question asks about sourdough classes. None of the retrieved passages reaches the cutoff, so the application skips the chat request and says it couldn't find an answer in the handbook. The evaluation command checks labeled questions about the café and questions outside its scope. These checks measure retrieval on this small dataset.
+Next I ask about sourdough classes. The handbook has no relevant passage, so the assistant explains that it cannot find an answer. In my retrieval evaluation, all eleven in-scope questions found the expected section in the top three, and all four unsupported questions were rejected by the similarity filter.

@@ -1,15 +1,16 @@
-{"question":"Can I keep something I borrowed for an extra week?","expected":["loan-return"]}
-{"question":"What happens if I get there fifteen minutes after my slot starts?","expected":["visit-late"]}
-{"question":"Does the building have an entrance without stairs?","expected":["access-visit"]}
-{"question":"Can I take your drill home to work on my shelf?","expected":["loan-eligibility"]}
-{"question":"Would someone help me with a torn seam on a clean shirt?","expected":["textile-intake"]}
-{"question":"What should I do if a tool I checked out is broken?","expected":["loan-damage"]}
-{"question":"Do I need to be a repair expert to help at the welcome desk?","expected":["volunteer-start"]}
-{"question":"Can I come in with no reservation?","expected":["visit-booking"]}
-{"question":"May a carer accompany me to my visit?","expected":["access-visit"]}
-{"question":"Do you take leather upholstery?","expected":["textile-intake"]}
-{"question":"What does a membership cost?","expected":["loan-eligibility"]}
+{"question":"Can I keep something I borrowed for an extra week?","expected":["loan-return"],"facts":[["once","one time","one extension"],["seven calendar days","7 calendar days","seven days","another week","an extra week"],["waiting"],["before the due date","prior to the due date"]]}
+{"question":"What happens if I get there fifteen minutes after my slot starts?","expected":["visit-late"],"facts":[["walk-in"],["give the appointment","give your appointment","reassigned","may be given","may be allocated"]]}
+{"question":"Does the building have an entrance without stairs?","expected":["access-visit"],"facts":[["side entrance"],["willow lane"]]}
+{"question":"Can I take your drill home to work on my shelf?","expected":["loan-eligibility"],"facts":[["cannot be borrowed","cannot take","can't take","not allowed to take","not available for borrowing"],["supervised use","under supervision","with supervision"],["on site","on-site"]],"forbidden":["can borrow them","can be borrowed for supervised"]}
+{"question":"Would someone help me with a torn seam on a clean shirt?","expected":["textile-intake"],"facts":[["textile table"],["mending","torn seam","split seam"]]}
+{"question":"What should I do if a tool I checked out is broken?","expected":["loan-damage"],"facts":[["lending desk"],["stop using"],["return"]]}
+{"question":"Do I need to be a repair expert to help at the welcome desk?","expected":["volunteer-start"],"facts":[["no prior repair experience","without prior repair experience","without repair experience","do not need repair experience","do not need prior repair experience","no repair experience","don't need prior repair experience"]]}
+{"question":"Can I come in with no reservation?","expected":["visit-booking"],"facts":[["welcome desk"],["if a volunteer is free","if a volunteer is available","if there is a volunteer available"]]}
+{"question":"May a carer accompany me to my visit?","expected":["access-visit"],"facts":[["bring a support person","may accompany","can accompany","bring a carer"]]}
+{"question":"Do you take leather upholstery?","expected":["textile-intake"],"facts":[["does not handle leather","doesn't handle leather","declines leather","does not accept leather","not accepted","not handle leather","cannot accept leather"]]}
+{"question":"What does a membership cost?","expected":["loan-eligibility"],"facts":[["free","no charge","no cost"]]}
 {"question":"Do you offer weekend sourdough baking classes?","expected":[]}
 {"question":"How many parking spaces are in the rear car park?","expected":[]}
 {"question":"Can you sharpen my ice skates?","expected":[]}
 {"question":"Is there somewhere to buy lunch?","expected":[]}
+{"question":"What time does the tool lending desk close on Saturday?","expected":[],"generation_only":true}
