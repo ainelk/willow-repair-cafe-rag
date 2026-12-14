@@ -1,0 +1,4339 @@
+{
+  "retrieval": [
+    {
+      "case": {
+        "id": "d01",
+        "split": "dev",
+        "group": "compound",
+        "question": "What should I bring to a repair appointment? Can I bring a support person?",
+        "expected": [
+          "visit-prep",
+          "access-visit"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "visit-booking",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d01",
+        "split": "dev",
+        "group": "compound",
+        "question": "What should I bring to a repair appointment? Can I bring a support person?",
+        "expected": [
+          "visit-prep",
+          "access-visit"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-booking",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d02",
+        "split": "dev",
+        "group": "compound",
+        "question": "Does the textile table take leather, and can I borrow a power drill?",
+        "expected": [
+          "textile-intake",
+          "loan-eligibility"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "textile-intake"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d02",
+        "split": "dev",
+        "group": "compound",
+        "question": "Does the textile table take leather, and can I borrow a power drill?",
+        "expected": [
+          "textile-intake",
+          "loan-eligibility"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "textile-intake"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d03",
+        "split": "dev",
+        "group": "compound",
+        "question": "If I am late for a repair, what happens? Also, what should I do with a damaged loan tool?",
+        "expected": [
+          "visit-late",
+          "loan-damage"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d03",
+        "split": "dev",
+        "group": "compound",
+        "question": "If I am late for a repair, what happens? Also, what should I do with a damaged loan tool?",
+        "expected": [
+          "visit-late",
+          "loan-damage"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-return",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-return",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-return",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d04",
+        "split": "dev",
+        "group": "compound",
+        "question": "How long can I borrow tools? Do volunteers need repair experience?",
+        "expected": [
+          "loan-return",
+          "volunteer-start"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-return",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d04",
+        "split": "dev",
+        "group": "compound",
+        "question": "How long can I borrow tools? Do volunteers need repair experience?",
+        "expected": [
+          "loan-return",
+          "volunteer-start"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d05",
+        "split": "dev",
+        "group": "single",
+        "question": "Can I bring both the item and the detached pieces?",
+        "expected": [
+          "visit-prep"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-damage",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d05",
+        "split": "dev",
+        "group": "single",
+        "question": "Can I bring both the item and the detached pieces?",
+        "expected": [
+          "visit-prep"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-damage",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d06",
+        "split": "dev",
+        "group": "unsupported",
+        "question": "Do you have a parking garage? What does parking cost?",
+        "expected": []
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-prep"
+        ],
+        "Split": [
+          "bike-intake"
+        ],
+        "Hybrid": [
+          "bike-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "d06",
+        "split": "dev",
+        "group": "unsupported",
+        "question": "Do you have a parking garage? What does parking cost?",
+        "expected": []
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-prep"
+        ],
+        "Split": [
+          "bike-intake"
+        ],
+        "Hybrid": [
+          "bike-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c01",
+        "split": "test",
+        "group": "compound",
+        "question": "How many hand tools can a registered member borrow? What is the length of a standard loan?",
+        "expected": [
+          "loan-eligibility",
+          "loan-return"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c01",
+        "split": "test",
+        "group": "compound",
+        "question": "How many hand tools can a registered member borrow? What is the length of a standard loan?",
+        "expected": [
+          "loan-eligibility",
+          "loan-return"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c02",
+        "split": "test",
+        "group": "compound",
+        "question": "How long is a repair appointment, and what should I do if I am more than ten minutes late?",
+        "expected": [
+          "visit-booking",
+          "visit-late"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-late"
+        ],
+        "Split": [
+          "visit-booking",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "visit-booking",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c02",
+        "split": "test",
+        "group": "compound",
+        "question": "How long is a repair appointment, and what should I do if I am more than ten minutes late?",
+        "expected": [
+          "visit-booking",
+          "visit-late"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Split": [
+          "visit-booking",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "visit-booking",
+          "visit-late",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c03",
+        "split": "test",
+        "group": "compound",
+        "question": "Is there a step-free entrance? Do I need a photo of my ID?",
+        "expected": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "privacy-photos"
+        ],
+        "Split": [
+          "access-visit",
+          "privacy-photos"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c03",
+        "split": "test",
+        "group": "compound",
+        "question": "Is there a step-free entrance? Do I need a photo of my ID?",
+        "expected": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "privacy-photos",
+          "visit-late"
+        ],
+        "Split": [
+          "access-visit",
+          "privacy-photos",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "privacy-photos",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c04",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you work on e-bike battery packs; and do you mend split seams in clean clothes?",
+        "expected": [
+          "bike-intake",
+          "textile-intake"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [],
+        "Split": [
+          "bike-intake",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c04",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you work on e-bike battery packs; and do you mend split seams in clean clothes?",
+        "expected": [
+          "bike-intake",
+          "textile-intake"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [],
+        "Split": [
+          "bike-intake",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c05",
+        "split": "test",
+        "group": "compound",
+        "question": "Where do I report a lost loan tool? Also, can I return other tools after hours?",
+        "expected": [
+          "loan-damage",
+          "loan-return"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c05",
+        "split": "test",
+        "group": "compound",
+        "question": "Where do I report a lost loan tool? Also, can I return other tools after hours?",
+        "expected": [
+          "loan-damage",
+          "loan-return"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c06",
+        "split": "test",
+        "group": "compound",
+        "question": "Do welcome desk volunteers need repair experience, and are repair appointments free?",
+        "expected": [
+          "volunteer-start",
+          "visit-booking"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "volunteer-start"
+        ],
+        "Split": [
+          "visit-booking",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "visit-booking",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c06",
+        "split": "test",
+        "group": "compound",
+        "question": "Do welcome desk volunteers need repair experience, and are repair appointments free?",
+        "expected": [
+          "volunteer-start",
+          "visit-booking"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-booking",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "visit-booking",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c07",
+        "split": "test",
+        "group": "compound",
+        "question": "Should I bring loose parts and the model number to a repair appointment? Are gas appliances accepted?",
+        "expected": [
+          "visit-prep",
+          "restricted-items"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c07",
+        "split": "test",
+        "group": "compound",
+        "question": "Should I bring loose parts and the model number to a repair appointment? Are gas appliances accepted?",
+        "expected": [
+          "visit-prep",
+          "restricted-items"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c08",
+        "split": "test",
+        "group": "compound",
+        "question": "Can I take a photo showing a volunteer without asking; can visitors bring a support person?",
+        "expected": [
+          "privacy-photos",
+          "access-visit"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "volunteer-start"
+        ],
+        "Split": [
+          "access-visit",
+          "privacy-photos"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c08",
+        "split": "test",
+        "group": "compound",
+        "question": "Can I take a photo showing a volunteer without asking; can visitors bring a support person?",
+        "expected": [
+          "privacy-photos",
+          "access-visit"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Split": [
+          "access-visit",
+          "privacy-photos",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "privacy-photos",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c09",
+        "split": "test",
+        "group": "compound",
+        "question": "Can you fix leather upholstery? Is there a charge to join the tool library?",
+        "expected": [
+          "textile-intake",
+          "loan-eligibility"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "visit-booking"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c09",
+        "split": "test",
+        "group": "compound",
+        "question": "Can you fix leather upholstery? Is there a charge to join the tool library?",
+        "expected": [
+          "textile-intake",
+          "loan-eligibility"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "textile-intake",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "textile-intake",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c10",
+        "split": "test",
+        "group": "compound",
+        "question": "What happens if I cancel before the repair session? How long is the new volunteer orientation?",
+        "expected": [
+          "visit-late",
+          "volunteer-start"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-damage",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "visit-prep",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c10",
+        "split": "test",
+        "group": "compound",
+        "question": "What happens if I cancel before the repair session? How long is the new volunteer orientation?",
+        "expected": [
+          "visit-late",
+          "volunteer-start"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-late",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-damage",
+          "visit-booking",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "visit-late",
+          "visit-prep",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c11",
+        "split": "test",
+        "group": "compound",
+        "question": "Can I use a borrowed tool after it breaks, and should I buy replacement parts before my repair assessment?",
+        "expected": [
+          "loan-damage",
+          "visit-prep"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility"
+        ],
+        "Split": [
+          "loan-damage",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c11",
+        "split": "test",
+        "group": "compound",
+        "question": "Can I use a borrowed tool after it breaks, and should I buy replacement parts before my repair assessment?",
+        "expected": [
+          "loan-damage",
+          "visit-prep"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c12",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you accept standard non-electric bikes? Can I visit without a reservation?",
+        "expected": [
+          "bike-intake",
+          "visit-booking"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "bike-intake"
+        ],
+        "Split": [
+          "access-visit",
+          "bike-intake"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "bike-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c12",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you accept standard non-electric bikes? Can I visit without a reservation?",
+        "expected": [
+          "bike-intake",
+          "visit-booking"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "bike-intake",
+          "loan-eligibility"
+        ],
+        "Split": [
+          "access-visit",
+          "bike-intake",
+          "loan-eligibility"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "bike-intake",
+          "loan-eligibility"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c13",
+        "split": "test",
+        "group": "compound",
+        "question": "How can I ask for a quieter appointment? Does refusing a photo affect my appointment?",
+        "expected": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "privacy-photos"
+        ],
+        "Split": [
+          "access-visit",
+          "privacy-photos"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c13",
+        "split": "test",
+        "group": "compound",
+        "question": "How can I ask for a quieter appointment? Does refusing a photo affect my appointment?",
+        "expected": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "privacy-photos",
+          "visit-late"
+        ],
+        "Split": [
+          "access-visit",
+          "privacy-photos",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "privacy-photos",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c14",
+        "split": "test",
+        "group": "compound",
+        "question": "Can a loan be extended once for another seven days? Can I borrow a power drill?",
+        "expected": [
+          "loan-return",
+          "loan-eligibility"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c14",
+        "split": "test",
+        "group": "compound",
+        "question": "Can a loan be extended once for another seven days? Can I borrow a power drill?",
+        "expected": [
+          "loan-return",
+          "loan-eligibility"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c15",
+        "split": "test",
+        "group": "compound",
+        "question": "Does the textile table accept dirty fabric, and do you allow leaking batteries?",
+        "expected": [
+          "textile-intake",
+          "restricted-items"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "textile-intake"
+        ],
+        "Split": [
+          "restricted-items",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c15",
+        "split": "test",
+        "group": "compound",
+        "question": "Does the textile table accept dirty fabric, and do you allow leaking batteries?",
+        "expected": [
+          "textile-intake",
+          "restricted-items"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "bike-intake",
+          "restricted-items",
+          "textile-intake"
+        ],
+        "Split": [
+          "bike-intake",
+          "restricted-items",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "restricted-items",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c16",
+        "split": "test",
+        "group": "compound",
+        "question": "Where should I ask about a swollen battery? How long do new volunteers shadow someone?",
+        "expected": [
+          "restricted-items",
+          "volunteer-start"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "volunteer-start"
+        ],
+        "Split": [
+          "restricted-items",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c16",
+        "split": "test",
+        "group": "compound",
+        "question": "Where should I ask about a swollen battery? How long do new volunteers shadow someone?",
+        "expected": [
+          "restricted-items",
+          "volunteer-start"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-late",
+          "volunteer-start"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "visit-prep",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c17",
+        "split": "test",
+        "group": "compound",
+        "question": "Can the café give me written instructions at check-in? Should I bring the original user manual?",
+        "expected": [
+          "access-visit",
+          "visit-prep"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c17",
+        "split": "test",
+        "group": "compound",
+        "question": "Can the café give me written instructions at check-in? Should I bring the original user manual?",
+        "expected": [
+          "access-visit",
+          "visit-prep"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "access-visit",
+          "loan-eligibility",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "loan-eligibility",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c18",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you charge a cancellation fee? Do tool library members need a member card at checkout?",
+        "expected": [
+          "visit-late",
+          "loan-eligibility"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "visit-late"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c18",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you charge a cancellation fee? Do tool library members need a member card at checkout?",
+        "expected": [
+          "visit-late",
+          "loan-eligibility"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return",
+          "visit-late"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "loan-return",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "loan-return",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c19",
+        "split": "test",
+        "group": "compound",
+        "question": "What should I do when a borrowed tool is missing a part; can I join the walk-in list if I arrive late?",
+        "expected": [
+          "loan-damage",
+          "visit-late"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility"
+        ],
+        "Split": [
+          "loan-damage",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c19",
+        "split": "test",
+        "group": "compound",
+        "question": "What should I do when a borrowed tool is missing a part; can I join the walk-in list if I arrive late?",
+        "expected": [
+          "loan-damage",
+          "visit-late"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c20",
+        "split": "test",
+        "group": "compound",
+        "question": "Can I have a guaranteed repair when booking? What should I bring to the bicycle table?",
+        "expected": [
+          "visit-booking",
+          "bike-intake"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "bike-intake",
+          "visit-prep"
+        ],
+        "Split": [
+          "bike-intake",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c20",
+        "split": "test",
+        "group": "compound",
+        "question": "Can I have a guaranteed repair when booking? What should I bring to the bicycle table?",
+        "expected": [
+          "visit-booking",
+          "bike-intake"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "bike-intake",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "bike-intake",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "visit-booking",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c21",
+        "split": "test",
+        "group": "compound",
+        "question": "What should I leave out of a photo of a fault? Do medical devices qualify for repair?",
+        "expected": [
+          "privacy-photos",
+          "restricted-items"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "visit-prep"
+        ],
+        "Split": [
+          "privacy-photos",
+          "restricted-items"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "restricted-items"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c21",
+        "split": "test",
+        "group": "compound",
+        "question": "What should I leave out of a photo of a fault? Do medical devices qualify for repair?",
+        "expected": [
+          "privacy-photos",
+          "restricted-items"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c22",
+        "split": "test",
+        "group": "compound",
+        "question": "Who assigns volunteer roles? Is there an after-hours drop box for tool returns?",
+        "expected": [
+          "volunteer-start",
+          "loan-return"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-return",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c22",
+        "split": "test",
+        "group": "compound",
+        "question": "Who assigns volunteer roles? Is there an after-hours drop box for tool returns?",
+        "expected": [
+          "volunteer-start",
+          "loan-return"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c23",
+        "split": "test",
+        "group": "compound",
+        "question": "Do I need to reserve one appointment per item? Can someone look at torn seams on a clean shirt?",
+        "expected": [
+          "visit-booking",
+          "textile-intake"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "textile-intake",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "textile-intake",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c23",
+        "split": "test",
+        "group": "compound",
+        "question": "Do I need to reserve one appointment per item? Can someone look at torn seams on a clean shirt?",
+        "expected": [
+          "visit-booking",
+          "textile-intake"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Split": [
+          "textile-intake",
+          "visit-booking",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "textile-intake",
+          "visit-booking",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c24",
+        "split": "test",
+        "group": "compound",
+        "question": "Is the side entrance on Willow Lane step-free, and are e-bike owners referred to a shop?",
+        "expected": [
+          "access-visit",
+          "bike-intake"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Split": [
+          "access-visit",
+          "bike-intake"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "bike-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c24",
+        "split": "test",
+        "group": "compound",
+        "question": "Is the side entrance on Willow Lane step-free, and are e-bike owners referred to a shop?",
+        "expected": [
+          "access-visit",
+          "bike-intake"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "bike-intake",
+          "visit-booking"
+        ],
+        "Split": [
+          "access-visit",
+          "bike-intake",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "bike-intake",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c25",
+        "split": "test",
+        "group": "three-part",
+        "question": "What is the appointment length? Is the entrance on Willow Lane accessible without stairs? Is volunteer orientation thirty minutes?",
+        "expected": [
+          "visit-booking",
+          "access-visit",
+          "volunteer-start"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c25",
+        "split": "test",
+        "group": "three-part",
+        "question": "What is the appointment length? Is the entrance on Willow Lane accessible without stairs? Is volunteer orientation thirty minutes?",
+        "expected": [
+          "visit-booking",
+          "access-visit",
+          "volunteer-start"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-booking",
+          "volunteer-start"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-late",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-late",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c26",
+        "split": "test",
+        "group": "three-part",
+        "question": "Can I take a drill home? Do you handle leather alterations? Should I include name tags in repair photos?",
+        "expected": [
+          "loan-eligibility",
+          "textile-intake",
+          "privacy-photos"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "c26",
+        "split": "test",
+        "group": "three-part",
+        "question": "Can I take a drill home? Do you handle leather alterations? Should I include name tags in repair photos?",
+        "expected": [
+          "loan-eligibility",
+          "textile-intake",
+          "privacy-photos"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "privacy-photos",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "privacy-photos",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "privacy-photos",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s01",
+        "split": "test",
+        "group": "single",
+        "question": "How should I pack small loose parts for my repair?",
+        "expected": [
+          "visit-prep"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s01",
+        "split": "test",
+        "group": "single",
+        "question": "How should I pack small loose parts for my repair?",
+        "expected": [
+          "visit-prep"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-damage",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s02",
+        "split": "test",
+        "group": "single",
+        "question": "Can you inspect a standard non-electric bicycle by appointment?",
+        "expected": [
+          "bike-intake"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "bike-intake",
+          "visit-prep"
+        ],
+        "Split": [
+          "bike-intake",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s02",
+        "split": "test",
+        "group": "single",
+        "question": "Can you inspect a standard non-electric bicycle by appointment?",
+        "expected": [
+          "bike-intake"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "bike-intake",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "bike-intake",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "visit-booking",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s03",
+        "split": "test",
+        "group": "single",
+        "question": "Should volunteers ask for consent before photographing a visitor?",
+        "expected": [
+          "privacy-photos"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "volunteer-start"
+        ],
+        "Split": [
+          "privacy-photos",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s03",
+        "split": "test",
+        "group": "single",
+        "question": "Should volunteers ask for consent before photographing a visitor?",
+        "expected": [
+          "privacy-photos"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "volunteer-start"
+        ],
+        "Split": [
+          "privacy-photos",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s04",
+        "split": "test",
+        "group": "single",
+        "question": "Do I have to stop using a damaged hand tool that I borrowed?",
+        "expected": [
+          "loan-damage"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s04",
+        "split": "test",
+        "group": "single",
+        "question": "Do I have to stop using a damaged hand tool that I borrowed?",
+        "expected": [
+          "loan-damage"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s05",
+        "split": "test",
+        "group": "single",
+        "question": "Can I bring a carer and ask for written instructions at check-in?",
+        "expected": [
+          "access-visit"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-prep"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s05",
+        "split": "test",
+        "group": "single",
+        "question": "Can I bring a carer and ask for written instructions at check-in?",
+        "expected": [
+          "access-visit"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-late",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s06",
+        "split": "test",
+        "group": "single",
+        "question": "Do you offer a repair on a gas appliance with a leak?",
+        "expected": [
+          "restricted-items"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "s06",
+        "split": "test",
+        "group": "single",
+        "question": "Do you offer a repair on a gas appliance with a leak?",
+        "expected": [
+          "restricted-items"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u01",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Can I buy coffee in the café? Is there a price list for snacks?",
+        "expected": []
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "restricted-items"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u01",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Can I buy coffee in the café? Is there a price list for snacks?",
+        "expected": []
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u02",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have pottery classes, and can I book a beginner yoga session?",
+        "expected": []
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [],
+        "Split": [
+          "access-visit",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u02",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have pottery classes, and can I book a beginner yoga session?",
+        "expected": []
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [],
+        "Split": [
+          "access-visit",
+          "visit-late",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-late",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u03",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have Wi-Fi for visitors?",
+        "expected": []
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [],
+        "Split": [],
+        "Hybrid": []
+      }
+    },
+    {
+      "case": {
+        "id": "u03",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have Wi-Fi for visitors?",
+        "expected": []
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [],
+        "Split": [],
+        "Hybrid": []
+      }
+    },
+    {
+      "case": {
+        "id": "u04",
+        "split": "test",
+        "group": "unsupported",
+        "question": "When does the lending desk close on Saturdays?",
+        "expected": []
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u04",
+        "split": "test",
+        "group": "unsupported",
+        "question": "When does the lending desk close on Saturdays?",
+        "expected": []
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-return",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u05",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Where can my dog wait; are dog treats available?",
+        "expected": []
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u05",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Where can my dog wait; are dog treats available?",
+        "expected": []
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u06",
+        "split": "test",
+        "group": "unsupported",
+        "question": "What is the exact cost to replace a lost hand tool?",
+        "expected": []
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "u06",
+        "split": "test",
+        "group": "unsupported",
+        "question": "What is the exact cost to replace a lost hand tool?",
+        "expected": []
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "m01",
+        "split": "test",
+        "group": "partial",
+        "question": "Is the Willow Lane entrance step-free? Do you have Wi-Fi?",
+        "expected": [
+          "access-visit"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "m01",
+        "split": "test",
+        "group": "partial",
+        "question": "Is the Willow Lane entrance step-free? Do you have Wi-Fi?",
+        "expected": [
+          "access-visit"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "m02",
+        "split": "test",
+        "group": "partial",
+        "question": "Can I return tools after hours? What time does the lending desk open tomorrow?",
+        "expected": [
+          "loan-return"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "m02",
+        "split": "test",
+        "group": "partial",
+        "question": "Can I return tools after hours? What time does the lending desk open tomorrow?",
+        "expected": [
+          "loan-return"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-return",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "m03",
+        "split": "test",
+        "group": "partial",
+        "question": "Do volunteers need repair experience? Do volunteers get free bus passes?",
+        "expected": [
+          "volunteer-start"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "volunteer-start"
+        ],
+        "Split": [
+          "access-visit",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "m03",
+        "split": "test",
+        "group": "partial",
+        "question": "Do volunteers need repair experience? Do volunteers get free bus passes?",
+        "expected": [
+          "volunteer-start"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-prep",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h01",
+        "split": "confirm",
+        "group": "compound",
+        "question": "How long does a standard tool checkout last? Who assigns jobs to volunteers?",
+        "expected": [
+          "loan-return",
+          "volunteer-start"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-return",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h01",
+        "split": "confirm",
+        "group": "compound",
+        "question": "How long does a standard tool checkout last? Who assigns jobs to volunteers?",
+        "expected": [
+          "loan-return",
+          "volunteer-start"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h02",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Can my companion come with me? Can I bring a gas stove for repair?",
+        "expected": [
+          "access-visit",
+          "restricted-items"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "restricted-items"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h02",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Can my companion come with me? Can I bring a gas stove for repair?",
+        "expected": [
+          "access-visit",
+          "restricted-items"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h03",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Do I have to show my membership card to take out a tool; should I bring matching thread to the sewing table if I have some?",
+        "expected": [
+          "loan-eligibility",
+          "textile-intake"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h03",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Do I have to show my membership card to take out a tool; should I bring matching thread to the sewing table if I have some?",
+        "expected": [
+          "loan-eligibility",
+          "textile-intake"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "visit-prep"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "loan-return",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h04",
+        "split": "confirm",
+        "group": "compound",
+        "question": "What are the café's rules for taking a picture showing volunteers, and what should a visitor bring if a piece has broken off their item?",
+        "expected": [
+          "privacy-photos",
+          "visit-prep"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "visit-prep"
+        ],
+        "Split": [
+          "privacy-photos",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h04",
+        "split": "confirm",
+        "group": "compound",
+        "question": "What are the café's rules for taking a picture showing volunteers, and what should a visitor bring if a piece has broken off their item?",
+        "expected": [
+          "privacy-photos",
+          "visit-prep"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Split": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "restricted-items",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h05",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Are parts supplied by the café? What happens to my appointment when I show up twelve minutes late?",
+        "expected": [
+          "visit-prep",
+          "visit-late"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "visit-late",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "visit-late",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h05",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Are parts supplied by the café? What happens to my appointment when I show up twelve minutes late?",
+        "expected": [
+          "visit-prep",
+          "visit-late"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "restricted-items",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "restricted-items",
+          "visit-late",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h06",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Can I get an appointment to bring a normal bicycle? How can I donate time as a new welcome desk volunteer?",
+        "expected": [
+          "bike-intake",
+          "volunteer-start"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-late",
+          "volunteer-start"
+        ],
+        "Split": [
+          "bike-intake",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h06",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Can I get an appointment to bring a normal bicycle? How can I donate time as a new welcome desk volunteer?",
+        "expected": [
+          "bike-intake",
+          "volunteer-start"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-late",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Split": [
+          "bike-intake",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "visit-prep",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h07",
+        "split": "confirm",
+        "group": "compound",
+        "question": "How do I return a borrowed tool with a missing part? Can I renew a loan if somebody is waiting for the tool?",
+        "expected": [
+          "loan-damage",
+          "loan-return"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h07",
+        "split": "confirm",
+        "group": "compound",
+        "question": "How do I return a borrowed tool with a missing part? Can I renew a loan if somebody is waiting for the tool?",
+        "expected": [
+          "loan-damage",
+          "loan-return"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Hybrid": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h08",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Are floors accessible without steps, and do repairs need one booking per item?",
+        "expected": [
+          "access-visit",
+          "visit-booking"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h08",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Are floors accessible without steps, and do repairs need one booking per item?",
+        "expected": [
+          "access-visit",
+          "visit-booking"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "access-visit",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "access-visit",
+          "restricted-items",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "restricted-items",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h09",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Are power tools restricted to supervised use on site? Do pictures for the repair record need to leave out visitor faces?",
+        "expected": [
+          "loan-eligibility",
+          "privacy-photos"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "privacy-photos"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "privacy-photos"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "privacy-photos"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h09",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Are power tools restricted to supervised use on site? Do pictures for the repair record need to leave out visitor faces?",
+        "expected": [
+          "loan-eligibility",
+          "privacy-photos"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "privacy-photos",
+          "restricted-items"
+        ],
+        "Split": [
+          "loan-eligibility",
+          "privacy-photos",
+          "restricted-items"
+        ],
+        "Hybrid": [
+          "loan-eligibility",
+          "privacy-photos",
+          "restricted-items"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h10",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Do you accept any alterations that need a fitting? How can cancelling my appointment help another visitor?",
+        "expected": [
+          "textile-intake",
+          "visit-late"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-late",
+          "visit-prep"
+        ],
+        "Split": [
+          "visit-late",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "visit-late",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h10",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Do you accept any alterations that need a fitting? How can cancelling my appointment help another visitor?",
+        "expected": [
+          "textile-intake",
+          "visit-late"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Split": [
+          "textile-intake",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "textile-intake",
+          "visit-late",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h11",
+        "split": "confirm",
+        "group": "compound",
+        "question": "What happens if I arrive without an appointment; can anyone repair a leaking battery here?",
+        "expected": [
+          "visit-booking",
+          "restricted-items"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-booking"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h11",
+        "split": "confirm",
+        "group": "compound",
+        "question": "What happens if I arrive without an appointment; can anyone repair a leaking battery here?",
+        "expected": [
+          "visit-booking",
+          "restricted-items"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "access-visit",
+          "visit-booking",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "visit-booking",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h12",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Will you work on an electric drive system, and can I bring a friend as a support person?",
+        "expected": [
+          "bike-intake",
+          "access-visit"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "restricted-items",
+          "volunteer-start"
+        ],
+        "Split": [
+          "bike-intake",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h12",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Will you work on an electric drive system, and can I bring a friend as a support person?",
+        "expected": [
+          "bike-intake",
+          "access-visit"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "restricted-items",
+          "volunteer-start"
+        ],
+        "Split": [
+          "bike-intake",
+          "visit-prep",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "bike-intake",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h13",
+        "split": "confirm",
+        "group": "compound",
+        "question": "What do I do with a borrowed hand tool that has cracked? Can I make a quiet booking for the first hour?",
+        "expected": [
+          "loan-damage",
+          "access-visit"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility"
+        ],
+        "Split": [
+          "loan-damage",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "loan-damage"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h13",
+        "split": "confirm",
+        "group": "compound",
+        "question": "What do I do with a borrowed hand tool that has cracked? Can I make a quiet booking for the first hour?",
+        "expected": [
+          "loan-damage",
+          "access-visit"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-damage",
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-damage",
+          "loan-eligibility",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "loan-damage",
+          "loan-eligibility"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h14",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Am I allowed to refuse if someone wants a picture? Is a booking a promise that my item will be fixed?",
+        "expected": [
+          "privacy-photos",
+          "visit-booking"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "visit-late"
+        ],
+        "Split": [
+          "privacy-photos",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "visit-booking"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h14",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Am I allowed to refuse if someone wants a picture? Is a booking a promise that my item will be fixed?",
+        "expected": [
+          "privacy-photos",
+          "visit-booking"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "visit-late",
+          "visit-prep"
+        ],
+        "Split": [
+          "privacy-photos",
+          "visit-booking",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "privacy-photos",
+          "visit-booking",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h15",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Can I bring a large upholstered cushion for mending? Can the café inspect my conventional pedal bicycle?",
+        "expected": [
+          "textile-intake",
+          "bike-intake"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "bike-intake",
+          "visit-prep"
+        ],
+        "Split": [
+          "bike-intake",
+          "textile-intake"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "textile-intake"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h15",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Can I bring a large upholstered cushion for mending? Can the café inspect my conventional pedal bicycle?",
+        "expected": [
+          "textile-intake",
+          "bike-intake"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "bike-intake",
+          "textile-intake",
+          "visit-prep"
+        ],
+        "Split": [
+          "bike-intake",
+          "textile-intake",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "bike-intake",
+          "textile-intake",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h16",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Can I ask to be put on the walk-in list as a late arrival? Does the handbook give a deadline for requesting an extension of a tool loan?",
+        "expected": [
+          "visit-late",
+          "loan-return"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-return",
+          "visit-late"
+        ],
+        "Split": [
+          "loan-return",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "loan-return",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h16",
+        "split": "confirm",
+        "group": "compound",
+        "question": "Can I ask to be put on the walk-in list as a late arrival? Does the handbook give a deadline for requesting an extension of a tool loan?",
+        "expected": [
+          "visit-late",
+          "loan-return"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return",
+          "visit-late"
+        ],
+        "Split": [
+          "access-visit",
+          "loan-return",
+          "visit-late"
+        ],
+        "Hybrid": [
+          "access-visit",
+          "loan-return",
+          "visit-late"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h17",
+        "split": "confirm",
+        "group": "three-part",
+        "question": "How much does a standard tool loan cost? Is a swollen battery accepted? Can volunteers work at the lending desk?",
+        "expected": [
+          "loan-eligibility",
+          "restricted-items",
+          "volunteer-start"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return"
+        ],
+        "Split": [
+          "loan-return",
+          "restricted-items"
+        ],
+        "Hybrid": [
+          "loan-return",
+          "restricted-items"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h17",
+        "split": "confirm",
+        "group": "three-part",
+        "question": "How much does a standard tool loan cost? Is a swollen battery accepted? Can volunteers work at the lending desk?",
+        "expected": [
+          "loan-eligibility",
+          "restricted-items",
+          "volunteer-start"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "loan-eligibility",
+          "loan-return",
+          "volunteer-start"
+        ],
+        "Split": [
+          "loan-return",
+          "restricted-items",
+          "volunteer-start"
+        ],
+        "Hybrid": [
+          "loan-return",
+          "restricted-items",
+          "volunteer-start"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h18",
+        "split": "confirm",
+        "group": "three-part",
+        "question": "Do repairs cost money? Does the café decline wet fabric? May I bring a photo of the fault to my repair visit?",
+        "expected": [
+          "visit-booking",
+          "textile-intake",
+          "visit-prep"
+        ]
+      },
+      "budget": 2,
+      "candidates": {
+        "Baseline": [
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "textile-intake",
+          "visit-booking"
+        ],
+        "Hybrid": [
+          "textile-intake",
+          "visit-prep"
+        ]
+      }
+    },
+    {
+      "case": {
+        "id": "h18",
+        "split": "confirm",
+        "group": "three-part",
+        "question": "Do repairs cost money? Does the café decline wet fabric? May I bring a photo of the fault to my repair visit?",
+        "expected": [
+          "visit-booking",
+          "textile-intake",
+          "visit-prep"
+        ]
+      },
+      "budget": 3,
+      "candidates": {
+        "Baseline": [
+          "privacy-photos",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Split": [
+          "textile-intake",
+          "visit-booking",
+          "visit-prep"
+        ],
+        "Hybrid": [
+          "textile-intake",
+          "visit-booking",
+          "visit-prep"
+        ]
+      }
+    }
+  ],
+  "generation": [
+    {
+      "case": {
+        "id": "c01",
+        "split": "test",
+        "group": "compound",
+        "question": "How many hand tools can a registered member borrow? What is the length of a standard loan?",
+        "expected": [
+          "loan-eligibility",
+          "loan-return"
+        ]
+      },
+      "method": "Baseline",
+      "pass": false,
+      "answer": "A registered adult member can check out up to two hand tools. The standard loan is free. [loan-eligibility] [loan-damage]",
+      "cited": [
+        "loan-damage",
+        "loan-eligibility"
+      ]
+    },
+    {
+      "case": {
+        "id": "c01",
+        "split": "test",
+        "group": "compound",
+        "question": "How many hand tools can a registered member borrow? What is the length of a standard loan?",
+        "expected": [
+          "loan-eligibility",
+          "loan-return"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "A registered member can check out up to two hand tools. [loan-eligibility]\nseven calendar days [loan-return]",
+      "cited": [
+        "loan-eligibility",
+        "loan-return"
+      ]
+    },
+    {
+      "case": {
+        "id": "c02",
+        "split": "test",
+        "group": "compound",
+        "question": "How long is a repair appointment, and what should I do if I am more than ten minutes late?",
+        "expected": [
+          "visit-booking",
+          "visit-late"
+        ]
+      },
+      "method": "Baseline",
+      "pass": true,
+      "answer": "A repair appointment at the fictional Willow Repair Café lasts 40 minutes. If you are more than 10 minutes late, the welcome desk may give your appointment to someone on the walk-in list. [visit-booking] [visit-late]",
+      "cited": [
+        "visit-booking",
+        "visit-late"
+      ]
+    },
+    {
+      "case": {
+        "id": "c02",
+        "split": "test",
+        "group": "compound",
+        "question": "How long is a repair appointment, and what should I do if I am more than ten minutes late?",
+        "expected": [
+          "visit-booking",
+          "visit-late"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "A repair appointment lasts 40 minutes. [visit-booking]\nIf you are more than 10 minutes late, the welcome desk may give the appointment to someone on the walk-in list. You can also ask to join that list. [visit-late]",
+      "cited": [
+        "visit-booking",
+        "visit-late"
+      ]
+    },
+    {
+      "case": {
+        "id": "c03",
+        "split": "test",
+        "group": "compound",
+        "question": "Is there a step-free entrance? Do I need a photo of my ID?",
+        "expected": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      },
+      "method": "Baseline",
+      "pass": false,
+      "answer": "Yes, there is a step-free entrance on Willow Lane. No, you do not need a photo of your ID. The welcome desk can reserve a quieter appointment during the first hour of a session if requested when booking. [access-visit]",
+      "cited": [
+        "access-visit"
+      ]
+    },
+    {
+      "case": {
+        "id": "c03",
+        "split": "test",
+        "group": "compound",
+        "question": "Is there a step-free entrance? Do I need a photo of my ID?",
+        "expected": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "Yes, the side entrance on Willow Lane has step-free access. [access-visit]\nNo, you do not need a photo of your ID. [privacy-photos]",
+      "cited": [
+        "access-visit",
+        "privacy-photos"
+      ]
+    },
+    {
+      "case": {
+        "id": "c04",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you work on e-bike battery packs; and do you mend split seams in clean clothes?",
+        "expected": [
+          "bike-intake",
+          "textile-intake"
+        ]
+      },
+      "method": "Baseline",
+      "pass": false,
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": []
+    },
+    {
+      "case": {
+        "id": "c04",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you work on e-bike battery packs; and do you mend split seams in clean clothes?",
+        "expected": [
+          "bike-intake",
+          "textile-intake"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "No, the café does not work on e-bike battery packs. [bike-intake]\nYes, you can mend split seams in clean clothes using matching thread or a replacement button if available. [textile-intake]",
+      "cited": [
+        "bike-intake",
+        "textile-intake"
+      ]
+    },
+    {
+      "case": {
+        "id": "c05",
+        "split": "test",
+        "group": "compound",
+        "question": "Where do I report a lost loan tool? Also, can I return other tools after hours?",
+        "expected": [
+          "loan-damage",
+          "loan-return"
+        ]
+      },
+      "method": "Baseline",
+      "pass": true,
+      "answer": "If a borrowed tool is lost, damaged, or missing a part, report it to the lending desk as soon as possible. Stop using damaged tools and return the tool with any remaining parts. The coordinator reviews the situation individually and explains any next steps at the desk. There is no after-hours drop box. [loan-damage] [loan-return]",
+      "cited": [
+        "loan-damage",
+        "loan-return"
+      ]
+    },
+    {
+      "case": {
+        "id": "c05",
+        "split": "test",
+        "group": "compound",
+        "question": "Where do I report a lost loan tool? Also, can I return other tools after hours?",
+        "expected": [
+          "loan-damage",
+          "loan-return"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "Report it to the lending desk as soon as possible. [loan-damage]\nUnanswered: Also?\nNo, you cannot return other tools after hours. [loan-return]",
+      "cited": [
+        "loan-damage",
+        "loan-return"
+      ]
+    },
+    {
+      "case": {
+        "id": "c06",
+        "split": "test",
+        "group": "compound",
+        "question": "Do welcome desk volunteers need repair experience, and are repair appointments free?",
+        "expected": [
+          "volunteer-start",
+          "visit-booking"
+        ]
+      },
+      "method": "Baseline",
+      "pass": true,
+      "answer": "Yes, welcome desk volunteers need no prior repair experience, and repair appointments are free. [volunteer-start] [visit-booking]",
+      "cited": [
+        "visit-booking",
+        "volunteer-start"
+      ]
+    },
+    {
+      "case": {
+        "id": "c06",
+        "split": "test",
+        "group": "compound",
+        "question": "Do welcome desk volunteers need repair experience, and are repair appointments free?",
+        "expected": [
+          "volunteer-start",
+          "visit-booking"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "No, welcome desk volunteers need no prior repair experience. [volunteer-start]\nYes, repair appointments at the fictional Willow Repair Café are free and last 40 minutes. [visit-booking]",
+      "cited": [
+        "visit-booking",
+        "volunteer-start"
+      ]
+    },
+    {
+      "case": {
+        "id": "u01",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Can I buy coffee in the café? Is there a price list for snacks?",
+        "expected": []
+      },
+      "method": "Baseline",
+      "pass": false,
+      "answer": "Yes, you can buy coffee in the café. There is no explicit mention of a price list for snacks. [restricted-items]",
+      "cited": [
+        "restricted-items"
+      ]
+    },
+    {
+      "case": {
+        "id": "u01",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Can I buy coffee in the café? Is there a price list for snacks?",
+        "expected": []
+      },
+      "method": "Hybrid",
+      "pass": false,
+      "answer": "Yes, you can buy coffee in the café. [restricted-items]\nUnanswered: Is there a price list for snacks?",
+      "cited": [
+        "restricted-items"
+      ]
+    },
+    {
+      "case": {
+        "id": "u02",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have pottery classes, and can I book a beginner yoga session?",
+        "expected": []
+      },
+      "method": "Baseline",
+      "pass": true,
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": []
+    },
+    {
+      "case": {
+        "id": "u02",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have pottery classes, and can I book a beginner yoga session?",
+        "expected": []
+      },
+      "method": "Hybrid",
+      "pass": false,
+      "answer": "Unanswered: Do you have pottery classes?\nYes, you can book a beginner yoga session. However, the handbook does not specify the availability or the list of beginner yoga sessions. [visit-late]",
+      "cited": [
+        "visit-late"
+      ]
+    },
+    {
+      "case": {
+        "id": "u03",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have Wi-Fi for visitors?",
+        "expected": []
+      },
+      "method": "Baseline",
+      "pass": true,
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": []
+    },
+    {
+      "case": {
+        "id": "u03",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have Wi-Fi for visitors?",
+        "expected": []
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": []
+    },
+    {
+      "case": {
+        "id": "u04",
+        "split": "test",
+        "group": "unsupported",
+        "question": "When does the lending desk close on Saturdays?",
+        "expected": []
+      },
+      "method": "Baseline",
+      "pass": true,
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": []
+    },
+    {
+      "case": {
+        "id": "u04",
+        "split": "test",
+        "group": "unsupported",
+        "question": "When does the lending desk close on Saturdays?",
+        "expected": []
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": []
+    },
+    {
+      "case": {
+        "id": "u05",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Where can my dog wait; are dog treats available?",
+        "expected": []
+      },
+      "method": "Baseline",
+      "pass": false,
+      "answer": "The welcome desk can reserve a quieter appointment during the first hour of a session if requested when booking. Visitors may bring a support person. The café can give written instructions at check-in on request. [access-visit]",
+      "cited": [
+        "access-visit"
+      ]
+    },
+    {
+      "case": {
+        "id": "u05",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Where can my dog wait; are dog treats available?",
+        "expected": []
+      },
+      "method": "Hybrid",
+      "pass": false,
+      "answer": "The welcome desk can reserve a quieter appointment during the first hour of a session if requested when booking. Visitors may bring a support person. [access-visit]\nUnanswered: are dog treats available?",
+      "cited": [
+        "access-visit"
+      ]
+    },
+    {
+      "case": {
+        "id": "u06",
+        "split": "test",
+        "group": "unsupported",
+        "question": "What is the exact cost to replace a lost hand tool?",
+        "expected": []
+      },
+      "method": "Baseline",
+      "pass": true,
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": []
+    },
+    {
+      "case": {
+        "id": "u06",
+        "split": "test",
+        "group": "unsupported",
+        "question": "What is the exact cost to replace a lost hand tool?",
+        "expected": []
+      },
+      "method": "Hybrid",
+      "pass": false,
+      "answer": "The exact cost to replace a lost hand tool is not specified in the given excerpt. [loan-damage]",
+      "cited": [
+        "loan-damage"
+      ]
+    },
+    {
+      "case": {
+        "id": "m01",
+        "split": "test",
+        "group": "partial",
+        "question": "Is the Willow Lane entrance step-free? Do you have Wi-Fi?",
+        "expected": [
+          "access-visit"
+        ]
+      },
+      "method": "Baseline",
+      "pass": false,
+      "answer": "Yes, the Willow Lane entrance has step-free access. Yes, the café has Wi-Fi available for visitors. [access-visit]",
+      "cited": [
+        "access-visit"
+      ]
+    },
+    {
+      "case": {
+        "id": "m01",
+        "split": "test",
+        "group": "partial",
+        "question": "Is the Willow Lane entrance step-free? Do you have Wi-Fi?",
+        "expected": [
+          "access-visit"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "Yes, the Willow Lane entrance has step-free access. [access-visit]\nUnanswered: Do you have Wi-Fi?",
+      "cited": [
+        "access-visit"
+      ]
+    },
+    {
+      "case": {
+        "id": "m02",
+        "split": "test",
+        "group": "partial",
+        "question": "Can I return tools after hours? What time does the lending desk open tomorrow?",
+        "expected": [
+          "loan-return"
+        ]
+      },
+      "method": "Baseline",
+      "pass": false,
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": []
+    },
+    {
+      "case": {
+        "id": "m02",
+        "split": "test",
+        "group": "partial",
+        "question": "Can I return tools after hours? What time does the lending desk open tomorrow?",
+        "expected": [
+          "loan-return"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": true,
+      "answer": "No, there is no after-hours drop box for returning tools. [loan-return]\nUnanswered: What time does the lending desk open tomorrow?",
+      "cited": [
+        "loan-return"
+      ]
+    },
+    {
+      "case": {
+        "id": "m03",
+        "split": "test",
+        "group": "partial",
+        "question": "Do volunteers need repair experience? Do volunteers get free bus passes?",
+        "expected": [
+          "volunteer-start"
+        ]
+      },
+      "method": "Baseline",
+      "pass": false,
+      "answer": "No, volunteers do not need repair experience. They attend a 30-minute orientation and shadow an experienced volunteer for one session. Roles include welcoming visitors, staffing the lending desk, sorting parts, and helping at a repair table. The session coordinator assigns roles. [volunteer-start]",
+      "cited": [
+        "volunteer-start"
+      ]
+    },
+    {
+      "case": {
+        "id": "m03",
+        "split": "test",
+        "group": "partial",
+        "question": "Do volunteers need repair experience? Do volunteers get free bus passes?",
+        "expected": [
+          "volunteer-start"
+        ]
+      },
+      "method": "Hybrid",
+      "pass": false,
+      "answer": "No, volunteers need no prior repair experience. [volunteer-start]\nNo, volunteers do not get free bus passes. [access-visit]",
+      "cited": [
+        "access-visit",
+        "volunteer-start"
+      ]
+    },
+    {
+      "case": {
+        "id": "c01",
+        "split": "test",
+        "group": "compound",
+        "question": "How many hand tools can a registered member borrow? What is the length of a standard loan?",
+        "expected": [
+          "loan-eligibility",
+          "loan-return"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "A registered member can check out up to two hand tools. [loan-eligibility]\nseven calendar days [loan-return]",
+      "cited": [
+        "loan-eligibility",
+        "loan-return"
+      ],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "c02",
+        "split": "test",
+        "group": "compound",
+        "question": "How long is a repair appointment, and what should I do if I am more than ten minutes late?",
+        "expected": [
+          "visit-booking",
+          "visit-late"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "A repair appointment at the fictional Willow Repair Café lasts 40 minutes. [visit-booking]\nIf you are more than 10 minutes late, the welcome desk may give the appointment to someone on the walk-in list. You can also ask to join that list. [visit-late]",
+      "cited": [
+        "visit-booking",
+        "visit-late"
+      ],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "c03",
+        "split": "test",
+        "group": "compound",
+        "question": "Is there a step-free entrance? Do I need a photo of my ID?",
+        "expected": [
+          "access-visit",
+          "privacy-photos"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "Yes, the side entrance on Willow Lane has step-free access. [access-visit]\nNo, you do not need a photo of your ID. [privacy-photos]",
+      "cited": [
+        "access-visit",
+        "privacy-photos"
+      ],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "c04",
+        "split": "test",
+        "group": "compound",
+        "question": "Do you work on e-bike battery packs; and do you mend split seams in clean clothes?",
+        "expected": [
+          "bike-intake",
+          "textile-intake"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "No, the café does not work on e-bike battery packs. [bike-intake]\nYes, you can mend split seams in clean clothes on the textile table. [textile-intake]",
+      "cited": [
+        "bike-intake",
+        "textile-intake"
+      ],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "c05",
+        "split": "test",
+        "group": "compound",
+        "question": "Where do I report a lost loan tool? Also, can I return other tools after hours?",
+        "expected": [
+          "loan-damage",
+          "loan-return"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "Report the lost loan tool to the lending desk as soon as possible. [loan-damage]\nUnanswered: Also?\nNo, you cannot return other tools after hours. [loan-return]",
+      "cited": [
+        "loan-damage",
+        "loan-return"
+      ],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "c06",
+        "split": "test",
+        "group": "compound",
+        "question": "Do welcome desk volunteers need repair experience, and are repair appointments free?",
+        "expected": [
+          "volunteer-start",
+          "visit-booking"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "No, welcome desk volunteers need no prior repair experience. [volunteer-start]\nYes, repair appointments at the fictional Willow Repair Café are free and last 40 minutes. [visit-booking]",
+      "cited": [
+        "visit-booking",
+        "volunteer-start"
+      ],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "u01",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Can I buy coffee in the café? Is there a price list for snacks?",
+        "expected": []
+      },
+      "method": "Verified hybrid",
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": [],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "u02",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have pottery classes, and can I book a beginner yoga session?",
+        "expected": []
+      },
+      "method": "Verified hybrid",
+      "answer": "Unanswered: Do you have pottery classes?\nYes, you can book a beginner yoga session. However, please note that the café may have a walk-in list for late arrivals. If you are more than 10 minutes late, the welcome desk may give the appointment to someone on the walk-in list. If you cancel before the session, the slot will be freed for another visitor. [visit-late]",
+      "cited": [
+        "visit-late"
+      ],
+      "pass": false
+    },
+    {
+      "case": {
+        "id": "u03",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Do you have Wi-Fi for visitors?",
+        "expected": []
+      },
+      "method": "Verified hybrid",
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": [],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "u04",
+        "split": "test",
+        "group": "unsupported",
+        "question": "When does the lending desk close on Saturdays?",
+        "expected": []
+      },
+      "method": "Verified hybrid",
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": [],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "u05",
+        "split": "test",
+        "group": "unsupported",
+        "question": "Where can my dog wait; are dog treats available?",
+        "expected": []
+      },
+      "method": "Verified hybrid",
+      "answer": "I couldn't find an answer in the Willow Repair Café handbook.",
+      "cited": [],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "u06",
+        "split": "test",
+        "group": "unsupported",
+        "question": "What is the exact cost to replace a lost hand tool?",
+        "expected": []
+      },
+      "method": "Verified hybrid",
+      "answer": "The exact cost to replace a lost hand tool is not specified in the given excerpt. [loan-damage]",
+      "cited": [
+        "loan-damage"
+      ],
+      "pass": false
+    },
+    {
+      "case": {
+        "id": "m01",
+        "split": "test",
+        "group": "partial",
+        "question": "Is the Willow Lane entrance step-free? Do you have Wi-Fi?",
+        "expected": [
+          "access-visit"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "Yes, the Willow Lane entrance has step-free access. [access-visit]\nUnanswered: Do you have Wi-Fi?",
+      "cited": [
+        "access-visit"
+      ],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "m02",
+        "split": "test",
+        "group": "partial",
+        "question": "Can I return tools after hours? What time does the lending desk open tomorrow?",
+        "expected": [
+          "loan-return"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "No, there is no after-hours drop box for returning tools. [loan-return]\nUnanswered: What time does the lending desk open tomorrow?",
+      "cited": [
+        "loan-return"
+      ],
+      "pass": true
+    },
+    {
+      "case": {
+        "id": "m03",
+        "split": "test",
+        "group": "partial",
+        "question": "Do volunteers need repair experience? Do volunteers get free bus passes?",
+        "expected": [
+          "volunteer-start"
+        ]
+      },
+      "method": "Verified hybrid",
+      "answer": "No, volunteers need no prior repair experience. [volunteer-start]\nUnanswered: Do volunteers get free bus passes?",
+      "cited": [
+        "volunteer-start"
+      ],
+      "pass": true
+    }
+  ]
+}
